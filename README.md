@@ -1,9 +1,0 @@
-# Talk-Around
-
-1. MongoDB Atlas: create a free cluster and a database user, allow network access for Render, copy the connection string (put `talkaround` as the database name).
-2. Put this folder in a GitHub repository (files at the top level).
-3. Render: New > Web Service > pick the repository. Build: `npm install`. Start: `npm start`.
-4. Environment variables: MONGODB_URI, JWT_SECRET (long random text), NODE_ENV=production, OWNER_EMAIL, OWNER_PASSWORD (8+ characters).
-5. Open the Render link and log in with the owner email and password. Words load on the first start.
-
-Words: github.com/drkameleon/complete-hsk-vocabulary (MIT), definitions from CC-CEDICT (CC BY-SA 4.0).
