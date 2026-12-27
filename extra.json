@@ -1,0 +1,186 @@
+[
+{
+"s": "穿搭",
+"t": "穿搭",
+"p": "chuān dā",
+"level": 7,
+"en": "Outfit; styling; how one dresses and matches clothes.",
+"zh": "穿衣搭配，指个人穿着的风格和组合。"
+},
+{
+"s": "剧组",
+"t": "劇組",
+"p": "jù zǔ",
+"level": 7,
+"en": "Film crew; TV production team.",
+"zh": "拍摄电影、电视剧或排演戏剧的工作团队。"
+},
+{
+"s": "服装",
+"t": "服裝",
+"p": "fú zhuāng",
+"level": 5,
+"en": "Clothing; costume; dress; attire.",
+"zh": "衣服鞋帽等穿戴用品的总称，也指演出用的戏服。"
+},
+{
+"s": "表演",
+"t": "表演",
+"p": "biǎo yǎn",
+"level": 3,
+"en": "To perform; to act; performance.",
+"zh": "演员在舞台或镜头前扮演角色，或向观众展示技艺。"
+},
+{
+"s": "风格",
+"t": "風格",
+"p": "fēng gé",
+"level": 5,
+"en": "Style; manner; distinctive character.",
+"zh": "文学、艺术、穿着或行为等方面所表现出的独特风貌。"
+},
+{
+"s": "方面",
+"t": "方面",
+"p": "fāng miàn",
+"level": 4,
+"en": "Aspect; side; respect; field.",
+"zh": "事情的某一个角度或领域。"
+},
+{
+"s": "女性",
+"t": "女性",
+"p": "nǚ xìng",
+"level": 5,
+"en": "Woman; female; femininity.",
+"zh": "人类中雌性的一半，即女子。"
+},
+{
+"s": "围着",
+"t": "圍著",
+"p": "wéi zhe",
+"level": 5,
+"en": "Revolving around; surrounding; wrapping around.",
+"zh": "环绕在周围；在口语中常指以某人或某事为中心。"
+},
+{
+"s": "家庭",
+"t": "家庭",
+"p": "jiā tíng",
+"level": 5,
+"en": "Family; household.",
+"zh": "由婚姻、血缘或收养关系结合在一起的共同生活单位。"
+},
+{
+"s": "身心",
+"t": "身心",
+"p": "shēn xīn",
+"level": 7,
+"en": "Body and mind; physical and mental.",
+"zh": "身体和心理（通常合起来指一个人的整体状态）。"
+},
+{
+"s": "戏",
+"t": "戲",
+"p": "xì",
+"level": 7,
+"en": "Drama; play; show; acting.",
+"zh": "戏剧、电影、电视剧，也可指演员的表演。"
+},
+{
+"s": "大致",
+"t": "大致",
+"p": "dà zhì",
+"level": 6,
+"en": "Roughly; approximately; general.",
+"zh": "大体上；基本上（不涉及太多细节）。"
+},
+{
+"s": "成长",
+"t": "成長",
+"p": "chéng zhǎng",
+"level": 5,
+"en": "To grow up; to mature; personal growth.",
+"zh": "指人或事物由小到大、由不成熟到成熟的发展过程。"
+},
+{
+"s": "过程",
+"t": "過程",
+"p": "guò chéng",
+"level": 4,
+"en": "Process; course of events.",
+"zh": "事情进行或事物发展所经过的程序和阶段。"
+},
+{
+"s": "成为",
+"t": "成為",
+"p": "chéng wéi",
+"level": 4,
+"en": "To become; to turn into.",
+"zh": "发展或变化为某种人或事物。"
+},
+{
+"s": "喜剧",
+"t": "喜劇",
+"p": "xǐ jù",
+"level": 7,
+"en": "Comedy.",
+"zh": "以幽默、诙谐、讽刺等手法引起观众笑声的戏剧或电影。"
+},
+{
+"s": "本子",
+"t": "本子",
+"p": "běn zi",
+"level": 3,
+"en": "Notebook; (in film/TV) script (short for 剧本).",
+"zh": "装订成册用来记事的纸本；在影视圈指“剧本”。"
+},
+{
+"s": "悬疑",
+"t": "懸疑",
+"p": "xuán yí",
+"level": 7,
+"en": "Suspense; mystery (genre).",
+"zh": "影视、文学中让人感到紧张、好奇、想知道真相的情节或题材。"
+},
+{
+"s": "家庭伦理上面",
+"t": "家庭倫理上面",
+"p": "jiā tíng lún lǐ shàng mian",
+"level": 7,
+"en": "In terms of family ethics / family drama.",
+"zh": "指在家庭成员关系、道德规范和家庭故事这一方面。"
+},
+{
+"s": "铺垫",
+"t": "鋪墊",
+"p": "pū diàn",
+"level": 7,
+"en": "Foreshadowing; buildup; groundwork.",
+"zh": "为了衬托或引出后面的主要情节、人物而提前做的安排。"
+},
+{
+"s": "力量",
+"t": "力量",
+"p": "lì liàng",
+"level": 5,
+"en": "Strength; power; force.",
+"zh": "体力、精神上的能量，或能够推动事物发展的作用。"
+},
+{
+"s": "角色",
+"t": "角色",
+"p": "jué sè",
+"level": 5,
+"en": "Role; character (in a story/play).",
+"zh": "戏剧、电影或生活中所扮演的特定人物或身份。"
+},
+{
+"s": "迷茫",
+"t": "迷茫",
+"p": "mí máng",
+"level": 7,
+"en": "Lost; confused; bewildered (about direction).",
+"zh": "对未来或眼前的处境感到不清楚、不确定，不知道该怎么办。"
+}
+]
