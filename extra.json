@@ -1,0 +1,1594 @@
+[
+{
+"s": "穿搭",
+"t": "穿搭",
+"p": "chuān dā",
+"level": 7,
+"en": "Outfit; styling; how one dresses and matches clothes.",
+"zh": "穿衣搭配，指个人穿着的风格和组合。"
+},
+{
+"s": "剧组",
+"t": "劇組",
+"p": "jù zǔ",
+"level": 7,
+"en": "Film crew; TV production team.",
+"zh": "拍摄电影、电视剧或排演戏剧的工作团队。"
+},
+{
+"s": "服装",
+"t": "服裝",
+"p": "fú zhuāng",
+"level": 5,
+"en": "Clothing; costume; dress; attire.",
+"zh": "衣服鞋帽等穿戴用品的总称，也指演出用的戏服。"
+},
+{
+"s": "表演",
+"t": "表演",
+"p": "biǎo yǎn",
+"level": 3,
+"en": "To perform; to act; performance.",
+"zh": "演员在舞台或镜头前扮演角色，或向观众展示技艺。"
+},
+{
+"s": "风格",
+"t": "風格",
+"p": "fēng gé",
+"level": 5,
+"en": "Style; manner; distinctive character.",
+"zh": "文学、艺术、穿着或行为等方面所表现出的独特风貌。"
+},
+{
+"s": "方面",
+"t": "方面",
+"p": "fāng miàn",
+"level": 4,
+"en": "Aspect; side; respect; field.",
+"zh": "事情的某一个角度或领域。"
+},
+{
+"s": "女性",
+"t": "女性",
+"p": "nǚ xìng",
+"level": 5,
+"en": "Woman; female; femininity.",
+"zh": "人类中雌性的一半，即女子。"
+},
+{
+"s": "围着",
+"t": "圍著",
+"p": "wéi zhe",
+"level": 5,
+"en": "Revolving around; surrounding; wrapping around.",
+"zh": "环绕在周围；在口语中常指以某人或某事为中心。"
+},
+{
+"s": "家庭",
+"t": "家庭",
+"p": "jiā tíng",
+"level": 5,
+"en": "Family; household.",
+"zh": "由婚姻、血缘或收养关系结合在一起的共同生活单位。"
+},
+{
+"s": "身心",
+"t": "身心",
+"p": "shēn xīn",
+"level": 7,
+"en": "Body and mind; physical and mental.",
+"zh": "身体和心理（通常合起来指一个人的整体状态）。"
+},
+{
+"s": "戏",
+"t": "戲",
+"p": "xì",
+"level": 7,
+"en": "Drama; play; show; acting.",
+"zh": "戏剧、电影、电视剧，也可指演员的表演。"
+},
+{
+"s": "大致",
+"t": "大致",
+"p": "dà zhì",
+"level": 6,
+"en": "Roughly; approximately; general.",
+"zh": "大体上；基本上（不涉及太多细节）。"
+},
+{
+"s": "成长",
+"t": "成長",
+"p": "chéng zhǎng",
+"level": 5,
+"en": "To grow up; to mature; personal growth.",
+"zh": "指人或事物由小到大、由不成熟到成熟的发展过程。"
+},
+{
+"s": "过程",
+"t": "過程",
+"p": "guò chéng",
+"level": 4,
+"en": "Process; course of events.",
+"zh": "事情进行或事物发展所经过的程序和阶段。"
+},
+{
+"s": "成为",
+"t": "成為",
+"p": "chéng wéi",
+"level": 4,
+"en": "To become; to turn into.",
+"zh": "发展或变化为某种人或事物。"
+},
+{
+"s": "喜剧",
+"t": "喜劇",
+"p": "xǐ jù",
+"level": 7,
+"en": "Comedy.",
+"zh": "以幽默、诙谐、讽刺等手法引起观众笑声的戏剧或电影。"
+},
+{
+"s": "本子",
+"t": "本子",
+"p": "běn zi",
+"level": 3,
+"en": "Notebook; (in film/TV) script (short for 剧本).",
+"zh": "装订成册用来记事的纸本；在影视圈指“剧本”。"
+},
+{
+"s": "悬疑",
+"t": "懸疑",
+"p": "xuán yí",
+"level": 7,
+"en": "Suspense; mystery (genre).",
+"zh": "影视、文学中让人感到紧张、好奇、想知道真相的情节或题材。"
+},
+{
+"s": "家庭伦理上面",
+"t": "家庭倫理上面",
+"p": "jiā tíng lún lǐ shàng mian",
+"level": 7,
+"en": "In terms of family ethics / family drama.",
+"zh": "指在家庭成员关系、道德规范和家庭故事这一方面。"
+},
+{
+"s": "铺垫",
+"t": "鋪墊",
+"p": "pū diàn",
+"level": 7,
+"en": "Foreshadowing; buildup; groundwork.",
+"zh": "为了衬托或引出后面的主要情节、人物而提前做的安排。"
+},
+{
+"s": "力量",
+"t": "力量",
+"p": "lì liàng",
+"level": 5,
+"en": "Strength; power; force.",
+"zh": "体力、精神上的能量，或能够推动事物发展的作用。"
+},
+{
+"s": "角色",
+"t": "角色",
+"p": "jué sè",
+"level": 5,
+"en": "Role; character (in a story/play).",
+"zh": "戏剧、电影或生活中所扮演的特定人物或身份。"
+},
+{
+"s": "迷茫",
+"t": "迷茫",
+"p": "mí máng",
+"level": 7,
+"en": "Lost; confused; bewildered (about direction).",
+"zh": "对未来或眼前的处境感到不清楚、不确定，不知道该怎么办。"
+},
+{
+"s": "护理",
+"t": "護理",
+"p": "hù lǐ",
+"level": 8,
+"en": "nursing care",
+"zh": "照料病人、帮助恢复的工作"
+},
+{
+"s": "病房",
+"t": "病房",
+"p": "bìng fáng",
+"level": 8,
+"en": "ward",
+"zh": "住院者休息和治疗的房间"
+},
+{
+"s": "急诊",
+"t": "急診",
+"p": "jí zhěn",
+"level": 8,
+"en": "emergency department",
+"zh": "马上处理危重情况的科室"
+},
+{
+"s": "手术室",
+"t": "手術室",
+"p": "shǒu shù shì",
+"level": 8,
+"en": "operating room",
+"zh": "开刀治疗的房间"
+},
+{
+"s": "重症监护室",
+"t": "重症監護室",
+"p": "zhòng zhèng jiān hù shì",
+"level": 8,
+"en": "intensive care unit",
+"zh": "日夜严密照看危重者的病房"
+},
+{
+"s": "药房",
+"t": "藥房",
+"p": "yào fáng",
+"level": 8,
+"en": "pharmacy",
+"zh": "配药和取药的地方"
+},
+{
+"s": "住院",
+"t": "住院",
+"p": "zhù yuàn",
+"level": 8,
+"en": "to be admitted",
+"zh": "留在医疗机构接受治疗"
+},
+{
+"s": "出院",
+"t": "出院",
+"p": "chū yuàn",
+"level": 8,
+"en": "to be discharged",
+"zh": "治疗后离开医疗机构回家"
+},
+{
+"s": "护士长",
+"t": "護士長",
+"p": "hù shì zhǎng",
+"level": 8,
+"en": "head nurse",
+"zh": "带领护理团队的负责人"
+},
+{
+"s": "麻醉师",
+"t": "麻醉師",
+"p": "má zuì shī",
+"level": 8,
+"en": "anaesthetist",
+"zh": "让手术者不感到痛的专业人员"
+},
+{
+"s": "药剂师",
+"t": "藥劑師",
+"p": "yào jì shī",
+"level": 8,
+"en": "pharmacist",
+"zh": "负责配药和用药指导的人"
+},
+{
+"s": "病历",
+"t": "病歷",
+"p": "bìng lì",
+"level": 8,
+"en": "medical record",
+"zh": "记录病情和治疗的档案"
+},
+{
+"s": "知情同意书",
+"t": "知情同意書",
+"p": "zhī qíng tóng yì shū",
+"level": 8,
+"en": "informed consent form",
+"zh": "了解情况后签字答应治疗的文件"
+},
+{
+"s": "生命体征",
+"t": "生命體徵",
+"p": "shēng mìng tǐ zhēng",
+"level": 8,
+"en": "vital signs",
+"zh": "体温、脉搏、呼吸、血压等基本指标"
+},
+{
+"s": "体温",
+"t": "體溫",
+"p": "tǐ wēn",
+"level": 8,
+"en": "body temperature",
+"zh": "身体的冷热度数"
+},
+{
+"s": "呼吸频率",
+"t": "呼吸頻率",
+"p": "hū xī pín lǜ",
+"level": 8,
+"en": "respiratory rate",
+"zh": "每分钟吸气呼气的次数"
+},
+{
+"s": "血氧饱和度",
+"t": "血氧飽和度",
+"p": "xuè yǎng bǎo hé dù",
+"level": 8,
+"en": "oxygen saturation",
+"zh": "血液携带氧气的百分比"
+},
+{
+"s": "心率",
+"t": "心率",
+"p": "xīn lǜ",
+"level": 8,
+"en": "heart rate",
+"zh": "心脏每分钟跳动的次数"
+},
+{
+"s": "血糖",
+"t": "血糖",
+"p": "xuè táng",
+"level": 8,
+"en": "blood glucose",
+"zh": "血液里葡萄糖的含量"
+},
+{
+"s": "体重",
+"t": "體重",
+"p": "tǐ zhòng",
+"level": 8,
+"en": "body weight",
+"zh": "身体有多重"
+},
+{
+"s": "疼痛",
+"t": "疼痛",
+"p": "téng tòng",
+"level": 8,
+"en": "pain",
+"zh": "身体难受的痛感"
+},
+{
+"s": "头痛",
+"t": "頭痛",
+"p": "tóu tòng",
+"level": 8,
+"en": "headache",
+"zh": "脑袋部位作痛"
+},
+{
+"s": "胸痛",
+"t": "胸痛",
+"p": "xiōng tòng",
+"level": 8,
+"en": "chest pain",
+"zh": "胸部作痛"
+},
+{
+"s": "腹痛",
+"t": "腹痛",
+"p": "fù tòng",
+"level": 8,
+"en": "abdominal pain",
+"zh": "肚子部位作痛"
+},
+{
+"s": "发热",
+"t": "發熱",
+"p": "fā rè",
+"level": 8,
+"en": "fever",
+"zh": "体温高于正常"
+},
+{
+"s": "便秘",
+"t": "便祕",
+"p": "biàn mì",
+"level": 8,
+"en": "constipation",
+"zh": "排便困难、次数少"
+},
+{
+"s": "头晕",
+"t": "頭暈",
+"p": "tóu yūn",
+"level": 8,
+"en": "dizziness",
+"zh": "感觉天旋地转、站不稳"
+},
+{
+"s": "呼吸困难",
+"t": "呼吸困難",
+"p": "hū xī kùn nan",
+"level": 8,
+"en": "difficulty breathing",
+"zh": "喘不上气"
+},
+{
+"s": "乏力",
+"t": "乏力",
+"p": "fá lì",
+"level": 8,
+"en": "fatigue",
+"zh": "浑身没劲"
+},
+{
+"s": "水肿",
+"t": "水腫",
+"p": "shuǐ zhǒng",
+"level": 8,
+"en": "oedema",
+"zh": "组织积水而肿胀"
+},
+{
+"s": "出血",
+"t": "出血",
+"p": "chū xuè",
+"level": 8,
+"en": "bleeding",
+"zh": "血从血管里流出来"
+},
+{
+"s": "皮疹",
+"t": "皮疹",
+"p": "pí zhěn",
+"level": 8,
+"en": "rash",
+"zh": "皮肤上起的红点或疙瘩"
+},
+{
+"s": "瘙痒",
+"t": "瘙癢",
+"p": "sào yǎng",
+"level": 8,
+"en": "itching",
+"zh": "皮肤想抓挠的感觉"
+},
+{
+"s": "抽搐",
+"t": "抽搐",
+"p": "chōu chù",
+"level": 8,
+"en": "convulsion",
+"zh": "肌肉不受控制地抖动"
+},
+{
+"s": "休克",
+"t": "休克",
+"p": "xiū kè",
+"level": 8,
+"en": "shock",
+"zh": "全身血液供应严重不足的危急状态"
+},
+{
+"s": "炎症",
+"t": "炎症",
+"p": "yán zhèng",
+"level": 8,
+"en": "inflammation",
+"zh": "组织出现红肿热痛的反应"
+},
+{
+"s": "高血压",
+"t": "高血壓",
+"p": "gāo xuè yā",
+"level": 8,
+"en": "hypertension",
+"zh": "血管压力长期偏高的病"
+},
+{
+"s": "糖尿病",
+"t": "糖尿病",
+"p": "táng niào bìng",
+"level": 8,
+"en": "diabetes",
+"zh": "血糖长期过高的病"
+},
+{
+"s": "心脏病",
+"t": "心臟病",
+"p": "xīn zàng bìng",
+"level": 8,
+"en": "heart disease",
+"zh": "心脏方面的疾病"
+},
+{
+"s": "中风",
+"t": "中風",
+"p": "zhòng fēng",
+"level": 8,
+"en": "stroke",
+"zh": "脑部血管堵塞或破裂"
+},
+{
+"s": "肺炎",
+"t": "肺炎",
+"p": "fèi yán",
+"level": 8,
+"en": "pneumonia",
+"zh": "肺部发炎的病"
+},
+{
+"s": "哮喘",
+"t": "哮喘",
+"p": "xiào chuǎn",
+"level": 8,
+"en": "asthma",
+"zh": "气道变窄、反复喘息的病"
+},
+{
+"s": "骨折",
+"t": "骨折",
+"p": "gǔ zhé",
+"level": 8,
+"en": "fracture",
+"zh": "骨头断裂"
+},
+{
+"s": "伤口",
+"t": "傷口",
+"p": "shāng kǒu",
+"level": 8,
+"en": "wound",
+"zh": "皮肤或组织破损的地方"
+},
+{
+"s": "压疮",
+"t": "壓瘡",
+"p": "yā chuāng",
+"level": 8,
+"en": "pressure injury",
+"zh": "长期受压造成的皮肤损伤"
+},
+{
+"s": "肝脏",
+"t": "肝臟",
+"p": "gān zàng",
+"level": 8,
+"en": "liver",
+"zh": "帮助解毒和代谢的器官"
+},
+{
+"s": "肾脏",
+"t": "腎臟",
+"p": "shèn zàng",
+"level": 8,
+"en": "kidney",
+"zh": "过滤血液、产生尿液的器官"
+},
+{
+"s": "血管",
+"t": "血管",
+"p": "xuè guǎn",
+"level": 8,
+"en": "blood vessel",
+"zh": "输送血液的管道"
+},
+{
+"s": "静脉",
+"t": "靜脈",
+"p": "jìng mài",
+"level": 8,
+"en": "vein",
+"zh": "把血液送回心脏的血管"
+},
+{
+"s": "输液",
+"t": "輸液",
+"p": "shū yè",
+"level": 8,
+"en": "intravenous infusion",
+"zh": "把液体慢慢滴进静脉"
+},
+{
+"s": "输血",
+"t": "輸血",
+"p": "shū xuè",
+"level": 8,
+"en": "blood transfusion",
+"zh": "把血液补给需要的人"
+},
+{
+"s": "抽血",
+"t": "抽血",
+"p": "chōu xuè",
+"level": 8,
+"en": "to draw blood",
+"zh": "从血管取血化验"
+},
+{
+"s": "心电图",
+"t": "心電圖",
+"p": "xīn diàn tú",
+"level": 8,
+"en": "electrocardiogram",
+"zh": "记录心脏电活动的图形"
+},
+{
+"s": "超声检查",
+"t": "超聲檢查",
+"p": "chāo shēng jiǎn chá",
+"level": 8,
+"en": "ultrasound scan",
+"zh": "用声波查看体内情况"
+},
+{
+"s": "换药",
+"t": "換藥",
+"p": "huàn yào",
+"level": 8,
+"en": "to change a dressing",
+"zh": "给伤口更换敷料和药物"
+},
+{
+"s": "缝合",
+"t": "縫合",
+"p": "féng hé",
+"level": 8,
+"en": "suturing",
+"zh": "用线把伤口合起来"
+},
+{
+"s": "无菌",
+"t": "無菌",
+"p": "wú jūn",
+"level": 8,
+"en": "sterile",
+"zh": "没有任何活的细菌"
+},
+{
+"s": "导尿",
+"t": "導尿",
+"p": "dǎo niào",
+"level": 8,
+"en": "urinary catheterisation",
+"zh": "插管帮助排出尿液"
+},
+{
+"s": "吸氧",
+"t": "吸氧",
+"p": "xī yǎng",
+"level": 8,
+"en": "oxygen therapy",
+"zh": "给病人补充氧气"
+},
+{
+"s": "心肺复苏",
+"t": "心肺復甦",
+"p": "xīn fèi fù sū",
+"level": 8,
+"en": "CPR",
+"zh": "按压胸部和通气来抢救"
+},
+{
+"s": "翻身",
+"t": "翻身",
+"p": "fān shēn",
+"level": 8,
+"en": "repositioning",
+"zh": "帮卧床者变换姿势"
+},
+{
+"s": "口服",
+"t": "口服",
+"p": "kǒu fú",
+"level": 8,
+"en": "oral (by mouth)",
+"zh": "从嘴里吃进去的给药方式"
+},
+{
+"s": "肌肉注射",
+"t": "肌肉注射",
+"p": "jī ròu zhù shè",
+"level": 8,
+"en": "intramuscular injection",
+"zh": "把药打进肌肉里"
+},
+{
+"s": "皮下注射",
+"t": "皮下注射",
+"p": "pí xià zhù shè",
+"level": 8,
+"en": "subcutaneous injection",
+"zh": "把药打到皮肤下面"
+},
+{
+"s": "剂量",
+"t": "劑量",
+"p": "jì liàng",
+"level": 8,
+"en": "dose",
+"zh": "每次用药的分量"
+},
+{
+"s": "处方",
+"t": "處方",
+"p": "chǔ fāng",
+"level": 8,
+"en": "prescription",
+"zh": "开药的书面单子"
+},
+{
+"s": "医嘱",
+"t": "醫囑",
+"p": "yī zhǔ",
+"level": 8,
+"en": "medical order",
+"zh": "治疗和护理的书面指示"
+},
+{
+"s": "过敏史",
+"t": "過敏史",
+"p": "guò mǐn shǐ",
+"level": 8,
+"en": "allergy history",
+"zh": "以前对什么东西过敏的记录"
+},
+{
+"s": "抗生素",
+"t": "抗生素",
+"p": "kàng shēng sù",
+"level": 8,
+"en": "antibiotic",
+"zh": "对付细菌的药"
+},
+{
+"s": "止痛药",
+"t": "止痛藥",
+"p": "zhǐ tòng yào",
+"level": 8,
+"en": "painkiller",
+"zh": "减轻痛感的药"
+},
+{
+"s": "退烧药",
+"t": "退燒藥",
+"p": "tuì shāo yào",
+"level": 8,
+"en": "fever reducer",
+"zh": "帮助降低体温的药"
+},
+{
+"s": "胰岛素",
+"t": "胰島素",
+"p": "yí dǎo sù",
+"level": 8,
+"en": "insulin",
+"zh": "帮助降低血糖的激素"
+},
+{
+"s": "生理盐水",
+"t": "生理鹽水",
+"p": "shēng lǐ yán shuǐ",
+"level": 8,
+"en": "normal saline",
+"zh": "浓度接近体液的盐水"
+},
+{
+"s": "注射器",
+"t": "注射器",
+"p": "zhù shè qì",
+"level": 8,
+"en": "syringe",
+"zh": "抽取和打入药液的器具"
+},
+{
+"s": "听诊器",
+"t": "聽診器",
+"p": "tīng zhěn qì",
+"level": 8,
+"en": "stethoscope",
+"zh": "听心跳和呼吸声的工具"
+},
+{
+"s": "体温计",
+"t": "體溫計",
+"p": "tǐ wēn jì",
+"level": 8,
+"en": "thermometer",
+"zh": "测量身体冷热的工具"
+},
+{
+"s": "血压计",
+"t": "血壓計",
+"p": "xuè yā jì",
+"level": 8,
+"en": "blood pressure monitor",
+"zh": "测量血管压力的仪器"
+},
+{
+"s": "轮椅",
+"t": "輪椅",
+"p": "lún yǐ",
+"level": 8,
+"en": "wheelchair",
+"zh": "带轮子的座位"
+},
+{
+"s": "担架",
+"t": "擔架",
+"p": "dān jià",
+"level": 8,
+"en": "stretcher",
+"zh": "抬送伤病者的用具"
+},
+{
+"s": "纱布",
+"t": "紗布",
+"p": "shā bù",
+"level": 8,
+"en": "gauze",
+"zh": "包扎伤口用的稀织布"
+},
+{
+"s": "绷带",
+"t": "繃帶",
+"p": "bēng dài",
+"level": 8,
+"en": "bandage",
+"zh": "缠绕固定的长布条"
+},
+{
+"s": "口罩",
+"t": "口罩",
+"p": "kǒu zhào",
+"level": 8,
+"en": "face mask",
+"zh": "遮住口鼻的防护用品"
+},
+{
+"s": "您哪里不舒服？",
+"t": "您哪裏不舒服？",
+"p": "nín nǎ lǐ bù shū fu",
+"level": 8,
+"en": "Where do you feel unwell?",
+"zh": "护士询问身体问题时说的话"
+},
+{
+"s": "请深呼吸",
+"t": "請深呼吸",
+"p": "qǐng shēn hū xī",
+"level": 8,
+"en": "Please take a deep breath",
+"zh": "请人慢慢吸气再呼气"
+},
+{
+"s": "您对什么药过敏吗？",
+"t": "您對什麼藥過敏嗎？",
+"p": "nín duì shén me yào guò mǐn ma",
+"level": 8,
+"en": "Are you allergic to any medicine?",
+"zh": "用药前确认禁忌时的问话"
+},
+{
+"s": "我是您的护士",
+"t": "我是您的護士",
+"p": "wǒ shì nín de hù shi",
+"level": 8,
+"en": "I am your nurse.",
+"zh": ""
+},
+{
+"s": "您叫什么名字？",
+"t": "您叫什麼名字？",
+"p": "nín jiào shén me míng zi",
+"level": 8,
+"en": "What is your name?",
+"zh": ""
+},
+{
+"s": "您的出生日期是？",
+"t": "您的出生日期是？",
+"p": "nín de chū shēng rì qī shì",
+"level": 8,
+"en": "What is your date of birth?",
+"zh": ""
+},
+{
+"s": "哪里疼？",
+"t": "哪裏疼？",
+"p": "nǎ lǐ téng",
+"level": 8,
+"en": "Where does it hurt?",
+"zh": ""
+},
+{
+"s": "疼多久了？",
+"t": "疼多久了？",
+"p": "téng duō jiǔ le",
+"level": 8,
+"en": "How long has it hurt?",
+"zh": ""
+},
+{
+"s": "从一到十，有多疼？",
+"t": "從一到十，有多疼？",
+"p": "cóng yī dào shí, yǒu duō téng",
+"level": 8,
+"en": "How bad is the pain from 1 to 10?",
+"zh": ""
+},
+{
+"s": "您吃过东西了吗？",
+"t": "您喫過東西了嗎？",
+"p": "nín chī guo dōng xi le ma",
+"level": 8,
+"en": "Have you eaten?",
+"zh": ""
+},
+{
+"s": "您在吃什么药？",
+"t": "您在喫什麼藥？",
+"p": "nín zài chī shén me yào",
+"level": 8,
+"en": "What medicines are you taking?",
+"zh": ""
+},
+{
+"s": "您怀孕了吗？",
+"t": "您懷孕了嗎？",
+"p": "nín huái yùn le ma",
+"level": 8,
+"en": "Are you pregnant?",
+"zh": ""
+},
+{
+"s": "请躺下",
+"t": "請躺下",
+"p": "qǐng tǎng xià",
+"level": 8,
+"en": "Please lie down.",
+"zh": ""
+},
+{
+"s": "请坐起来",
+"t": "請坐起來",
+"p": "qǐng zuò qǐ lái",
+"level": 8,
+"en": "Please sit up.",
+"zh": ""
+},
+{
+"s": "请张嘴",
+"t": "請張嘴",
+"p": "qǐng zhāng zuǐ",
+"level": 8,
+"en": "Please open your mouth.",
+"zh": ""
+},
+{
+"s": "请不要动",
+"t": "請不要動",
+"p": "qǐng bú yào dòng",
+"level": 8,
+"en": "Please keep still.",
+"zh": ""
+},
+{
+"s": "请握紧拳头",
+"t": "請握緊拳頭",
+"p": "qǐng wò jǐn quán tóu",
+"level": 8,
+"en": "Please make a fist.",
+"zh": ""
+},
+{
+"s": "别担心",
+"t": "別擔心",
+"p": "bié dān xīn",
+"level": 8,
+"en": "Don’t worry.",
+"zh": ""
+},
+{
+"s": "可能有点儿疼",
+"t": "可能有點兒疼",
+"p": "kě néng yǒu diǎnr téng",
+"level": 8,
+"en": "This may hurt a little.",
+"zh": ""
+},
+{
+"s": "有事请按铃",
+"t": "有事請按鈴",
+"p": "yǒu shì qǐng àn líng",
+"level": 8,
+"en": "Press the bell if you need help.",
+"zh": ""
+},
+{
+"s": "请再说一遍",
+"t": "請再說一遍",
+"p": "qǐng zài shuō yí biàn",
+"level": 8,
+"en": "Please say that again.",
+"zh": ""
+},
+{
+"s": "请说慢一点儿",
+"t": "請說慢一點兒",
+"p": "qǐng shuō màn yì diǎnr",
+"level": 8,
+"en": "Please speak more slowly.",
+"zh": ""
+},
+{
+"s": "我去叫医生",
+"t": "我去叫醫生",
+"p": "wǒ qù jiào yī shēng",
+"level": 8,
+"en": "I will call the doctor.",
+"zh": ""
+},
+{
+"s": "我们需要翻译",
+"t": "我們需要翻譯",
+"p": "wǒ men xū yào fān yì",
+"level": 8,
+"en": "We need an interpreter.",
+"zh": ""
+},
+{
+"s": "快来帮忙！",
+"t": "快來幫忙！",
+"p": "kuài lái bāng máng",
+"level": 8,
+"en": "Come and help, quickly!",
+"zh": ""
+},
+{
+"s": "叫救护车",
+"t": "叫救護車",
+"p": "jiào jiù hù chē",
+"level": 8,
+"en": "Call an ambulance.",
+"zh": ""
+},
+{
+"s": "心脏骤停",
+"t": "心臟驟停",
+"p": "xīn zàng zhòu tíng",
+"level": 8,
+"en": "cardiac arrest",
+"zh": ""
+},
+{
+"s": "呼吸停止",
+"t": "呼吸停止",
+"p": "hū xī tíng zhǐ",
+"level": 8,
+"en": "breathing has stopped",
+"zh": ""
+},
+{
+"s": "大出血",
+"t": "大出血",
+"p": "dà chū xuè",
+"level": 8,
+"en": "heavy bleeding",
+"zh": ""
+},
+{
+"s": "窒息",
+"t": "窒息",
+"p": "zhì xī",
+"level": 8,
+"en": "choking / asphyxia",
+"zh": ""
+},
+{
+"s": "中毒",
+"t": "中毒",
+"p": "zhòng dú",
+"level": 8,
+"en": "poisoning",
+"zh": ""
+},
+{
+"s": "烧伤",
+"t": "燒傷",
+"p": "shāo shāng",
+"level": 8,
+"en": "burn",
+"zh": ""
+},
+{
+"s": "烫伤",
+"t": "燙傷",
+"p": "tàng shāng",
+"level": 8,
+"en": "scald",
+"zh": ""
+},
+{
+"s": "跌倒",
+"t": "跌倒",
+"p": "diē dǎo",
+"level": 8,
+"en": "a fall",
+"zh": ""
+},
+{
+"s": "除颤器",
+"t": "除顫器",
+"p": "chú chàn qì",
+"level": 8,
+"en": "defibrillator",
+"zh": ""
+},
+{
+"s": "气管插管",
+"t": "氣管插管",
+"p": "qì guǎn chā guǎn",
+"level": 8,
+"en": "tracheal intubation",
+"zh": ""
+},
+{
+"s": "分诊",
+"t": "分診",
+"p": "fēn zhěn",
+"level": 8,
+"en": "triage",
+"zh": ""
+},
+{
+"s": "外科",
+"t": "外科",
+"p": "wài kē",
+"level": 8,
+"en": "surgery department",
+"zh": ""
+},
+{
+"s": "儿科",
+"t": "兒科",
+"p": "ér kē",
+"level": 8,
+"en": "paediatrics",
+"zh": ""
+},
+{
+"s": "妇产科",
+"t": "婦產科",
+"p": "fù chǎn kē",
+"level": 8,
+"en": "obstetrics and gynaecology",
+"zh": ""
+},
+{
+"s": "产房",
+"t": "產房",
+"p": "chǎn fáng",
+"level": 8,
+"en": "delivery room",
+"zh": ""
+},
+{
+"s": "护士站",
+"t": "護士站",
+"p": "hù shi zhàn",
+"level": 8,
+"en": "nurses’ station",
+"zh": ""
+},
+{
+"s": "主治医生",
+"t": "主治醫生",
+"p": "zhǔ zhì yī shēng",
+"level": 8,
+"en": "attending doctor",
+"zh": ""
+},
+{
+"s": "实习护士",
+"t": "實習護士",
+"p": "shí xí hù shi",
+"level": 8,
+"en": "student nurse",
+"zh": ""
+},
+{
+"s": "交接班",
+"t": "交接班",
+"p": "jiāo jiē bān",
+"level": 8,
+"en": "shift handover",
+"zh": ""
+},
+{
+"s": "值夜班",
+"t": "值夜班",
+"p": "zhí yè bān",
+"level": 8,
+"en": "to work the night shift",
+"zh": ""
+},
+{
+"s": "查房",
+"t": "查房",
+"p": "chá fáng",
+"level": 8,
+"en": "ward round",
+"zh": ""
+},
+{
+"s": "护理记录",
+"t": "護理記錄",
+"p": "hù lǐ jì lù",
+"level": 8,
+"en": "nursing notes",
+"zh": ""
+},
+{
+"s": "执业证书",
+"t": "執業證書",
+"p": "zhí yè zhèng shū",
+"level": 8,
+"en": "professional licence",
+"zh": ""
+},
+{
+"s": "肠道",
+"t": "腸道",
+"p": "cháng dào",
+"level": 8,
+"en": "intestines",
+"zh": ""
+},
+{
+"s": "膀胱",
+"t": "膀胱",
+"p": "páng guāng",
+"level": 8,
+"en": "bladder",
+"zh": ""
+},
+{
+"s": "大脑",
+"t": "大腦",
+"p": "dà nǎo",
+"level": 8,
+"en": "brain",
+"zh": ""
+},
+{
+"s": "脊柱",
+"t": "脊柱",
+"p": "jǐ zhù",
+"level": 8,
+"en": "spine",
+"zh": ""
+},
+{
+"s": "关节",
+"t": "關節",
+"p": "guān jié",
+"level": 8,
+"en": "joint",
+"zh": ""
+},
+{
+"s": "咳痰",
+"t": "咳痰",
+"p": "ké tán",
+"level": 8,
+"en": "coughing up phlegm",
+"zh": ""
+},
+{
+"s": "发冷",
+"t": "發冷",
+"p": "fā lěng",
+"level": 8,
+"en": "chills",
+"zh": ""
+},
+{
+"s": "肿胀",
+"t": "腫脹",
+"p": "zhǒng zhàng",
+"level": 8,
+"en": "swelling",
+"zh": ""
+},
+{
+"s": "心慌",
+"t": "心慌",
+"p": "xīn huāng",
+"level": 8,
+"en": "palpitations",
+"zh": ""
+},
+{
+"s": "尿频",
+"t": "尿頻",
+"p": "niào pín",
+"level": 8,
+"en": "frequent urination",
+"zh": ""
+},
+{
+"s": "便血",
+"t": "便血",
+"p": "biàn xuè",
+"level": 8,
+"en": "blood in stool",
+"zh": ""
+},
+{
+"s": "视力模糊",
+"t": "視力模糊",
+"p": "shì lì mó hu",
+"level": 8,
+"en": "blurred vision",
+"zh": ""
+},
+{
+"s": "心肌梗死",
+"t": "心肌梗死",
+"p": "xīn jī gěng sǐ",
+"level": 8,
+"en": "heart attack",
+"zh": ""
+},
+{
+"s": "心力衰竭",
+"t": "心力衰竭",
+"p": "xīn lì shuāi jié",
+"level": 8,
+"en": "heart failure",
+"zh": ""
+},
+{
+"s": "肾衰竭",
+"t": "腎衰竭",
+"p": "shèn shuāi jié",
+"level": 8,
+"en": "kidney failure",
+"zh": ""
+},
+{
+"s": "败血症",
+"t": "敗血症",
+"p": "bài xuè zhèng",
+"level": 8,
+"en": "sepsis",
+"zh": ""
+},
+{
+"s": "结核病",
+"t": "結核病",
+"p": "jié hé bìng",
+"level": 8,
+"en": "tuberculosis",
+"zh": ""
+},
+{
+"s": "肝炎",
+"t": "肝炎",
+"p": "gān yán",
+"level": 8,
+"en": "hepatitis",
+"zh": ""
+},
+{
+"s": "胃炎",
+"t": "胃炎",
+"p": "wèi yán",
+"level": 8,
+"en": "gastritis",
+"zh": ""
+},
+{
+"s": "阑尾炎",
+"t": "闌尾炎",
+"p": "lán wěi yán",
+"level": 8,
+"en": "appendicitis",
+"zh": ""
+},
+{
+"s": "贫血",
+"t": "貧血",
+"p": "pín xuè",
+"level": 8,
+"en": "anaemia",
+"zh": ""
+},
+{
+"s": "脱水",
+"t": "脫水",
+"p": "tuō shuǐ",
+"level": 8,
+"en": "dehydration",
+"zh": ""
+},
+{
+"s": "癫痫",
+"t": "癲癇",
+"p": "diān xián",
+"level": 8,
+"en": "epilepsy",
+"zh": ""
+},
+{
+"s": "痴呆",
+"t": "癡呆",
+"p": "chī dāi",
+"level": 8,
+"en": "dementia",
+"zh": ""
+},
+{
+"s": "抑郁症",
+"t": "抑鬱症",
+"p": "yì yù zhèng",
+"level": 8,
+"en": "depression",
+"zh": ""
+},
+{
+"s": "传染病",
+"t": "傳染病",
+"p": "chuán rǎn bìng",
+"level": 8,
+"en": "infectious disease",
+"zh": ""
+},
+{
+"s": "慢性病",
+"t": "慢性病",
+"p": "màn xìng bìng",
+"level": 8,
+"en": "chronic disease",
+"zh": ""
+},
+{
+"s": "静脉注射",
+"t": "靜脈注射",
+"p": "jìng mài zhù shè",
+"level": 8,
+"en": "intravenous injection",
+"zh": ""
+},
+{
+"s": "留置针",
+"t": "留置針",
+"p": "liú zhì zhēn",
+"level": 8,
+"en": "indwelling IV cannula",
+"zh": ""
+},
+{
+"s": "插胃管",
+"t": "插胃管",
+"p": "chā wèi guǎn",
+"level": 8,
+"en": "to insert a feeding tube",
+"zh": ""
+},
+{
+"s": "吸痰",
+"t": "吸痰",
+"p": "xī tán",
+"level": 8,
+"en": "suctioning",
+"zh": ""
+},
+{
+"s": "灌肠",
+"t": "灌腸",
+"p": "guàn cháng",
+"level": 8,
+"en": "enema",
+"zh": ""
+},
+{
+"s": "禁食",
+"t": "禁食",
+"p": "jìn shí",
+"level": 8,
+"en": "nil by mouth",
+"zh": ""
+},
+{
+"s": "术前准备",
+"t": "術前準備",
+"p": "shù qián zhǔn bèi",
+"level": 8,
+"en": "pre-operative preparation",
+"zh": ""
+},
+{
+"s": "术后护理",
+"t": "術後護理",
+"p": "shù hòu hù lǐ",
+"level": 8,
+"en": "post-operative care",
+"zh": ""
+},
+{
+"s": "降压药",
+"t": "降壓藥",
+"p": "jiàng yā yào",
+"level": 8,
+"en": "blood pressure medicine",
+"zh": ""
+},
+{
+"s": "抗凝药",
+"t": "抗凝藥",
+"p": "kàng níng yào",
+"level": 8,
+"en": "anticoagulant",
+"zh": ""
+},
+{
+"s": "利尿剂",
+"t": "利尿劑",
+"p": "lì niào jì",
+"level": 8,
+"en": "diuretic",
+"zh": ""
+},
+{
+"s": "镇静剂",
+"t": "鎮靜劑",
+"p": "zhèn jìng jì",
+"level": 8,
+"en": "sedative",
+"zh": ""
+},
+{
+"s": "吸氧管",
+"t": "吸氧管",
+"p": "xī yǎng guǎn",
+"level": 8,
+"en": "oxygen tube",
+"zh": ""
+},
+{
+"s": "导尿管",
+"t": "導尿管",
+"p": "dǎo niào guǎn",
+"level": 8,
+"en": "urinary catheter",
+"zh": ""
+},
+{
+"s": "便盆",
+"t": "便盆",
+"p": "biàn pén",
+"level": 8,
+"en": "bedpan",
+"zh": ""
+},
+{
+"s": "隔离衣",
+"t": "隔離衣",
+"p": "gé lí yī",
+"level": 8,
+"en": "isolation gown",
+"zh": ""
+},
+{
+"s": "呼叫铃",
+"t": "呼叫鈴",
+"p": "hū jiào líng",
+"level": 8,
+"en": "call bell",
+"zh": ""
+},
+{
+"s": "心电监护仪",
+"t": "心電監護儀",
+"p": "xīn diàn jiān hù yí",
+"level": 8,
+"en": "cardiac monitor",
+"zh": ""
+}
+]
